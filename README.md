@@ -1,5 +1,5 @@
 # 🖼️ wp_pikr (Wallpaper Picker)
-> *2nd July, 2026*
+> *2nd July, 2026*<br>
 > A handy terminal TUI tool for switching wallpapers seamlessly in Hyprland using the Caelestia Shell.
 
 ---
@@ -19,6 +19,6 @@
 > **You must modify the directory path location in `main.py` before running the tool, otherwise the script will break.**
 
 > [!TIP]
-> Never run FOSS (Free and Open Source Software) without reading through the code first! Take a quick peek to see what it does. Don't worry, though—I'm a good guy. 😄 `¯\_(ツ)_/¯`
+> Never run FOSS (Free and Open Source Software) without reading through the code first! Take a quick peek to see what it does. <br>Don't worry, though—I'm a good guy. 😄 `¯\_(ツ)_/¯`
 
 *If this saved you some terminal frustration, toss a star on the repo! ⭐*
