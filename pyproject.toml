@@ -1,0 +1,9 @@
+[project]
+name = "wp_pikr"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["textual>=8.2.8"]
+[project.scripts]
+wp_pikr = "wp_pikr.main:main"
