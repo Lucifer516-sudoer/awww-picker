@@ -1,24 +1,69 @@
-# 🖼️ wp_pikr (Wallpaper Picker)
-> *2nd July, 2026*<br>
-> A handy terminal TUI tool for switching wallpapers seamlessly in Hyprland using the Caelestia Shell.
+# WallpaperPicker app
 
----
+## Run the app
 
-## 🤔 What is this?
-- Just a handy tool for anyone to use.
-- Built specifically for anyone who has suffered through manually hunting down image files in a massive directory.
+### uv
 
-## 🚫 What this isn't!
-- Definitely not a 🌟 worthy masterpiece, but if it makes you happy, feel free to toss one!
-- Definitely not 100% production-grade or complex community software. 
-- This is just a script I built to solve my own problem.
+Run as a desktop app:
 
----
+```bash
+uv run flet run
+```
 
-> [!WARNING]
-> **You must modify the directory path location in `main.py` before running the tool, otherwise the script will break.**
+Run as a web app:
 
-> [!TIP]
-> Never run FOSS (Free and Open Source Software) without reading through the code first! Take a quick peek to see what it does. <br>Don't worry, though—I'm a good guy. 😄 `¯\_(ツ)_/¯`
+```bash
+uv run flet run --web
+```
 
-*If this saved you some terminal frustration, toss a star on the repo! ⭐*
+For more details on running the app, refer to the [Getting Started Guide](https://flet.dev/docs/).
+
+## Build the app
+
+### Android
+
+```bash
+flet build apk -v
+```
+
+For more details on building and signing `.apk` or `.aab`, refer to the [Android Packaging Guide](https://flet.dev/docs/publish/android/).
+
+### iOS
+
+```bash
+flet build ipa -v
+```
+
+For more details on building and signing `.ipa`, refer to the [iOS Packaging Guide](https://flet.dev/docs/publish/ios/).
+
+### macOS
+
+```bash
+flet build macos -v
+```
+
+For more details on building macOS package, refer to the [macOS Packaging Guide](https://flet.dev/docs/publish/macos/).
+
+### Linux
+
+```bash
+flet build linux -v
+```
+
+For more details on building Linux package, refer to the [Linux Packaging Guide](https://flet.dev/docs/publish/linux/).
+
+### Windows
+
+```bash
+flet build windows -v
+```
+
+For more details on building Windows package, refer to the [Windows Packaging Guide](https://flet.dev/docs/publish/windows/).
+
+### Web
+
+```bash
+flet build web -v
+```
+
+For more details on building Web app, refer to the [Web Packaging Guide](https://flet.dev/docs/publish/web/).
