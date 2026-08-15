@@ -3,7 +3,7 @@ from typing import Literal
 
 from pydantic import BaseModel, Field, field_validator
 
-from api.errors import DirectoryNotFoundError
+from awww_picker.api.errors import DirectoryNotFoundError, WallpaperFileNotFoundError
 
 
 class Location(BaseModel):
@@ -44,7 +44,7 @@ class Location(BaseModel):
         """
         if type_ == "file":
             if not location.is_file():
-                raise FileNotFoundError()
+                raise WallpaperFileNotFoundError()
         else:
             if not location.is_dir():
                 raise DirectoryNotFoundError()

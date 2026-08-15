@@ -1,24 +1,14 @@
 import flet as ft
 
+from awww_picker.ui.theme_config import DEFAULT_COLOR_SCHEME
+
 
 def main(page: ft.Page):
-    counter = ft.Text("0", size=50, data=0)
-
-    def increment_click(e: ft.Event[ft.FloatingActionButton]):
-        counter.data += 1
-        counter.value = str(counter.data)
-
-    page.floating_action_button = ft.FloatingActionButton(
-        icon=ft.Icons.ADD, key="increment", on_click=increment_click
-    )
-    page.add(
-        ft.SafeArea(
-            expand=True,
-            content=ft.Container(
-                content=counter,
-                alignment=ft.Alignment.CENTER,
-            ),
-        )
+    page.theme = ft.Theme(color_scheme=DEFAULT_COLOR_SCHEME)
+    page.title = "Awww Picker"
+    page.appbar = ft.AppBar(
+        title="✨️ Awww Picker",
+        key="app-bar",
     )
 
 

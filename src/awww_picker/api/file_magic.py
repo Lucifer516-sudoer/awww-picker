@@ -2,7 +2,7 @@ from enum import StrEnum
 
 import magic
 
-from api.custom_types import Wallpaper
+from awww_picker.api.custom_types import Wallpaper
 
 
 class FileType(StrEnum):

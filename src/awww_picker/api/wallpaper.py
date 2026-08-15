@@ -1,9 +1,10 @@
 import os
+import subprocess
 from typing import Any, Generator
 
-from api.custom_types import Directory, Wallpaper
-from api.errors import DirectoryNotFoundError
-from api.file_magic import FileMagic
+from awww_picker.api.custom_types import Directory, Wallpaper
+from awww_picker.api.errors import DirectoryNotFoundError
+from awww_picker.api.file_magic import FileMagic
 
 
 class WallpaperService:
@@ -40,3 +41,26 @@ class WallpaperService:
                 location=Wallpaper(path=self.directory.path / each)
             ):
                 yield Wallpaper(path=self.directory.path / each)
+
+    def apply_awww_wallpaper(self, wallpaper: Wallpaper) -> bool:
+        """Applies the wallpaper using awww via subprocess
+
+        Args:
+            wallpaper (Wallpaper): The location of the wallpaper
+
+        Returns:
+            bool: Returns `True` if applied wallpaper successfully, otherwise `False`
+        """
+        try:
+            if (
+                subprocess.run(
+                    ["awww", "img", str(wallpaper.path)],
+                    check=True,
+                    capture_output=True,
+                ).returncode
+                == 0
+            ):
+                return True
+            return False
+        except (subprocess.CalledProcessError, FileNotFoundError):
+            return False

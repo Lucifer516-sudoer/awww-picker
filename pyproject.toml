@@ -4,9 +4,12 @@ version = "0.1.0"
 description = ""
 readme = "README.md"
 requires-python = ">=3.10"
-authors = [{ name = "Flet developer", email = "you@example.com" }]
+authors = [
+    { name = "Lucifer516-sudoer", email = "harishvengatachalam02092005@gmail.com" },
+]
 dependencies = [
     "flet>=0.86.5",
+    "flet-mcp>=0.86.5",
     "pydantic-settings>=2.15.0",
     "python-magic>=0.4.27",
 ]
@@ -26,6 +29,7 @@ dev = [
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
 testpaths = ["tests"]
+pythonpath = ["src"]
 
 [tool.flet]
 desktop_flavor = "light"                      # Change to "full" to use flet-audio and flet-video
